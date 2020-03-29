@@ -19,12 +19,19 @@ Requirements:
       `sudo chmod a+x /home/pi/Desktop/Teams/Teams/Install.sh && sudo /home/pi/Desktop/Teams/Teams/Install.sh&`
 3. After that you should see a Desktop icon called teams!
 
-**When you encounter problems with the installtion, please review the troubleshooting guide in the wiki.**
+**When you encounter any issues with the installtion, please review the troubleshooting guide in the wiki first.**
 
 ### Automatic installation (installer)
 
 **Recommended when you just want to install the WebApp!**
 
-Go to the the release page on GitHub and chose the version best suited for you! 
+1. Go to the the release page on GitHub and chose the version best suited for you! 
 In this case use _`vX.XRPi`_  where the _X_ is the newest stable version.
 
+2. Download only the .deb file from the previously selected release!
+
+3. Now execute the downloaded file, by double-clicking it and when the installer is finished installing you should be ready to go.
+
+4. You can find Teams now in the menu under the office category.
+
+**When you encounter any issues with the installtion, please review the troubleshooting guide in the wiki first.**
