@@ -7,4 +7,8 @@
 
 1. Download or clone the files from the "code" section! 
    if you want to clone the files then install git via your command line and navigate in the terminal to your desktop.
-   Then enter the  
+   Then enter:
+               `git clone https://github.com/elmiba/Teams.git`
+2. Open a terminal window and enter following code to make the the files executeable and to install the programm:
+
+               ``
