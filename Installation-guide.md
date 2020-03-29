@@ -39,7 +39,13 @@ In this case use _`vX.XRPi`_  where the _X_ is the newest stable version.
 
 ## Installing Teams on other distributions of Linux
 
+### Manual Install
+
+This will be added soon!
+
 ### Automatic Install
 
 Follow the steps from the Raspberry Pi guide on how to install with .deb package except for the Version oft release! Select here a release wich has **_NOT_** the suffix **_RPi_** !!!
 For Example: `_v1.0 not v1.0RPi_`
+
+
