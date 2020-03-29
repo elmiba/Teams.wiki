@@ -35,3 +35,10 @@ In this case use _`vX.XRPi`_  where the _X_ is the newest stable version.
 4. You can find Teams now in the menu under the office category.
 
 **When you encounter any issues with the installtion, please review the troubleshooting guide in the wiki first.**
+
+
+## Installing Teams on other distributions of Linux
+
+### Automatic Install
+
+Follow the steps from the Raspberry Pi guide on how to install with .deb package except for the Version oft release! Select here a release wich has **_NOT_** the suffix **_RPi_** !!!
