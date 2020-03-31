@@ -20,8 +20,11 @@ TIP: By pressing the shortcut [red]#CTRL+T# you can open up a terminal window on
 [source,bash]
 sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop
 
- `_sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop_`
-   This will probably look something like this when you are using a Pi: `_sudo chmod a+x /home/pi/Desktop/Teams.desktop_` 
+i. This will most probably look something like this, when you are using a Pi:
+[source,bash]
+sudo chmod a+x /home/pi/Desktop/Teams.desktop
+ 
+
 8. In order to close to terminal window just type 
 [source,bash]
 exit
