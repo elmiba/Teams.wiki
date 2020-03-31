@@ -15,3 +15,8 @@
 6. Open a terminal window by pressing the shortcut "CTRL+T"
 7. enter this command: `_sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop_`
    This will probably look something like this when you are using a Pi: `_sudo chmod a+x /home/pi/Desktop/Teams.desktop_` 
+8. In order to close to terminal window just type 
+[source,bash]
+----
+exit 
+----
