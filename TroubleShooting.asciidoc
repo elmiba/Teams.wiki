@@ -13,7 +13,9 @@
 4. check if the permission to execute is set to everybody/any
 5. If it has a different value than described in number 4 go ahead with this guide
 6. Open a terminal window 
-TIP: by pressing the shortcut [red]#CTRL+T#
+
+TIP: By pressing the shortcut [red]#CTRL+T# you can open up a terminal window on many Linox OS's
+
 7. enter this command:
 [source,bash]
 sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop
@@ -22,15 +24,4 @@ sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop
    This will probably look something like this when you are using a Pi: `_sudo chmod a+x /home/pi/Desktop/Teams.desktop_` 
 8. In order to close to terminal window just type 
 [source,bash]
-----
-exit 
-
-WARNING: kjshdkas
-
-TIP: kjsdka
-
-IMPORTANT: kshdkja
-
-CAUTION: lksdhj
-
-HELP: test
+exit
