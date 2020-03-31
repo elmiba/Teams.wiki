@@ -5,8 +5,14 @@ ifdef::env-github[]
 :caution-caption: :fire:
 :warning-caption: :warning:
 endif::[]
+:toc:
+:toc-placement!:
+
+
 
 = Troubleshooting guide
+
+toc::[]
 
 == For Manual Installation
 
@@ -43,5 +49,9 @@ TIP: By pressing the shortcut [red]#CTRL+T# you can open up a terminal window on
 1. Open your file manager
 2. Go to:
 [source,shell]
-/usr/share/applications/
+ /usr/share/applications/
+
+3. Find the Teams.desktop file
+4. Follow steps 1 through 4 from above
+5. If the permission settings are not set to execute -> everybody continue here!
 
