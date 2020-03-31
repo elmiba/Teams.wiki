@@ -19,5 +19,12 @@ toc::[]
 
 1. Open a terminal window:
 2. Copy the link from your invitation mail!
-3. 
+3. After ``--app=`` paste your full link starting with ``https://teams.microsoft.com/...`` into the following code.
 
+[source,shell]
+ chromium-browser --user-agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)
+ Chrome/75.0.3770.90 Safari/537.36" --user-data-dir=/tmp/uli-neues-verzeichnis-fuer-teams --app=ENTER_YOUR_URL_HERE!!!
+
+4. Copy the code with your link included and execute it in the terminal by pating it and pressing enter.
+
+5. Now you are successfully joining the meeting!
