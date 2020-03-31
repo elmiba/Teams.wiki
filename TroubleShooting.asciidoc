@@ -25,10 +25,10 @@ endif::[]
 TIP: By pressing the shortcut [red]#CTRL+T# you can open up a terminal window on many Linox OS's
 
  7. enter this command: 
- [source,bash] 
+[source,bash] 
  sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop 
 
- 8. This will most probably look something like this, when you are using a Pi: 
+ i. This will most probably look something like this, when you are using a Pi: 
 [source,bash] 
  sudo chmod a+x /home/pi/Desktop/Teams.desktop
  
