@@ -42,7 +42,7 @@ TIP: **When you encounter any issues with the installtion, please review the tro
 
 ### Automatic installation (installer)
 
-**Recommended when you just want to install the WebApp!**
+CAUTION: **Recommended when you just want to install the WebApp!**
 
 1. Go to the the release page on GitHub and chose the version best suited for you! 
 In this case use _`vX.XRPi`_  where the _X_ is the newest stable version.
