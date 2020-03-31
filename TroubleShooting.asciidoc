@@ -12,8 +12,12 @@
 3. Select the last Tab called "permissions"
 4. check if the permission to execute is set to everybody/any
 5. If it has a different value than described in number 4 go ahead with this guide
-6. Open a terminal window by pressing the shortcut "CTRL+T"
-7. enter this command: `_sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop_`
+6. Open a terminal window by pressing the shortcut [red]#CTRL+T#
+7. enter this command:
+[source,bash]
+sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop
+
+ `_sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop_`
    This will probably look something like this when you are using a Pi: `_sudo chmod a+x /home/pi/Desktop/Teams.desktop_` 
 8. In order to close to terminal window just type 
 [source,bash]
