@@ -7,7 +7,7 @@
 
 toc::[]
 
-Requirements:
+#### Requirements:
 
 * You need to have Chromium version 72 or later installed on your device!
   You can check by typing `chromium-browser --version` in your terminal.
