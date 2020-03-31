@@ -1,11 +1,12 @@
-# Troubleshooting guide
+= Troubleshooting guide
 
-## For Manual Installation
+== For Manual Installation
 
-## For Automatic Installation
+== For Automatic Installation
 
-## For The Application
-### Popup: This isn't a correct .desktop file
+== For The Application
+=== Popup: This isn't a correct .desktop file
+==== If installed via "manual mode"
 1. Rightclick the desktop shortcut
 2. Go to preferences 
 3. Select the last Tab called "permissions"
