@@ -25,11 +25,11 @@ endif::[]
 TIP: By pressing the shortcut [red]#CTRL+T# you can open up a terminal window on many Linox OS's
 
  7. enter this command: 
-[source,bash] 
+[source,shell] 
  sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop 
 
  i. This will most probably look something like this, when you are using a Pi: 
-[source,bash] 
+[source,shell] 
  sudo chmod a+x /home/pi/Desktop/Teams.desktop
  
 
@@ -39,6 +39,9 @@ TIP: By pressing the shortcut [red]#CTRL+T# you can open up a terminal window on
 
  10. Now try to start Teams again.
 
-= If Teams got installed with the Debian package:
+==== If Teams got installed with the Debian package:
+1. Open your file manager
+2. Go to:
+[source,shell]
+/usr/share/applications/
 
-1. 
