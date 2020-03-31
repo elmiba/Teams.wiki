@@ -23,12 +23,12 @@ toc::[]
 ==== If installed via "manual mode"
  1. Rightclick the desktop shortcut
  2. Go to preferences 
- 3. Select the last Tab called "permissions"
- 4. check if the permission to execute is set to everybody/any
- 5. If it has a different value than described in number 4 go ahead with this guide
+ 3. Select the last Tab called ``"permissions"``
+ 4. check if the permission to execute is set to ``everybody/any``
+ 5. If it has a different value than described in number _4_ go ahead with this guide
  6. Open a terminal window 
 
-TIP: By pressing the shortcut [red]#CTRL+T# you can open up a terminal window on many Linox OS's
+TIP: By pressing the shortcut ``[red]#CTRL+T#`` you can open up a terminal window on many Linox OS's
 
  7. enter this command: 
 [source,shell] 
@@ -53,5 +53,5 @@ TIP: By pressing the shortcut [red]#CTRL+T# you can open up a terminal window on
 
 3. Find the Teams.desktop file
 4. Follow steps 1 through 4 from above
-5. If the permission settings are not set to execute -> everybody continue here!
+5. If the permission settings are not set ``execute -> everybody`` continue here!
 
