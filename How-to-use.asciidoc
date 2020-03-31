@@ -1,2 +1,23 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+:help-caption: :sos:
+endif::[]
+:toc:
+:toc-placement!:
+
+
+
 = How to use Teams:
+
+toc::[]
+
+== How to join meetings in Teams:
+
+1. Open a terminal window:
+2. Copy the link from your invitation mail!
+3. 
 
