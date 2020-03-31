@@ -12,7 +12,8 @@
 3. Select the last Tab called "permissions"
 4. check if the permission to execute is set to everybody/any
 5. If it has a different value than described in number 4 go ahead with this guide
-6. Open a terminal window by pressing the shortcut [red]#CTRL+T#
+6. Open a terminal window 
+TIP: by pressing the shortcut [red]#CTRL+T#
 7. enter this command:
 [source,bash]
 sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop
@@ -23,4 +24,13 @@ sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop
 [source,bash]
 ----
 exit 
-----
+
+WARNING: kjshdkas
+
+TIP: kjsdka
+
+IMPORTANT: kshdkja
+
+CAUTION: lksdhj
+
+HELP: test
