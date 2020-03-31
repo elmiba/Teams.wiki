@@ -1,6 +1,11 @@
+:toc:
+:toc-placement!:
+
 # How-To Guide
 
 **This is an Installation guide for installing MS Teams on linux using Chromium!**
+
+toc::[]
 
 Requirements:
 
