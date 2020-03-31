@@ -1,3 +1,10 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
 :toc:
 :toc-placement!:
 
@@ -16,7 +23,7 @@ toc::[]
 
 ### Manual Installation 
 
-**This is recommended for more advanced users who want to chose their Installation path and much more.**
+CAUTION: **This is recommended for more advanced users who want to chose their Installation path and much more.**
 
 1. Download or clone the files from the "code" section! 
    if you want to clone the files then install git via your command line and navigate in the terminal to your desktop.
@@ -26,7 +33,8 @@ toc::[]
       `sudo chmod a+x /home/pi/Desktop/Teams/Teams/Install.sh && sudo /home/pi/Desktop/Teams/Teams/Install.sh&`
 3. After that you should see a Desktop icon called teams!
 
-**When you encounter any issues with the installtion, please review the troubleshooting guide in the wiki first.**
+TIP: **When you encounter any issues with the installtion, please review the troubleshooting guide in the wiki
+ first.**
 
 ### Automatic installation (installer)
 
@@ -41,7 +49,8 @@ In this case use _`vX.XRPi`_  where the _X_ is the newest stable version.
 
 4. You can find Teams now in the menu under the office category.
 
-**When you encounter any issues with the installtion, please review the troubleshooting guide in the wiki first.**
+TIP: **When you encounter any issues with the installtion, please review the troubleshooting guide in the wiki
+ first.**
 
 
 ## Installing Teams on other distributions of Linux
@@ -52,7 +61,8 @@ This will be added soon!
 
 ### Automatic Install
 
-Follow the steps from the Raspberry Pi guide on how to install with .deb package except for the Version oft release! Select here a release wich has **_NOT_** the suffix **_RPi_** !!!
-For Example: `_v1.0 not v1.0RPi_`
+WARNING: Follow the steps from the Raspberry Pi guide on how to install with .deb package except for the Version oft
+ release! Select here a release wich has **_NOT_** the suffix **_RPi_** !!!
+ For Example: `_v1.0 not v1.0RPi_`
 
 
