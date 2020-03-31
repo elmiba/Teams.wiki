@@ -29,16 +29,15 @@ TIP: By pressing the shortcut [red]#CTRL+T# you can open up a terminal window on
  sudo chmod a+x /YOUR/PATH/HERE/Desktop/Teams.desktop 
 
  8. This will most probably look something like this, when you are using a Pi: 
- [source,bash] 
+[source,bash] 
  sudo chmod a+x /home/pi/Desktop/Teams.desktop
  
 
  9. In order to close to terminal window just type 
-
 [source,shell]
- exit
+  exit
 
-10. Now try to start Teams again.
+ 10. Now try to start Teams again.
 
 = If Teams got installed with the Debian package:
 
