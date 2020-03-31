@@ -4,6 +4,7 @@ ifdef::env-github[]
 :important-caption: :heavy_exclamation_mark:
 :caution-caption: :fire:
 :warning-caption: :warning:
+:help-caption: :sos:
 endif::[]
 :toc:
 :toc-placement!:
@@ -39,11 +40,11 @@ TIP: By pressing the shortcut ``[red]#CTRL+T#`` you can open up a terminal windo
  sudo chmod a+x /home/pi/Desktop/Teams.desktop
  
 
- 9. In order to close to terminal window just type 
+ 8. In order to close to terminal window just type 
 [source,shell]
   exit
 
- 10. Now try to start Teams again.
+ 9. Now try to start Teams again.
 
 ==== If Teams got installed with the Debian package:
 1. Open your file manager
@@ -54,4 +55,15 @@ TIP: By pressing the shortcut ``[red]#CTRL+T#`` you can open up a terminal windo
 3. Find the Teams.desktop file
 4. Follow steps 1 through 4 from above
 5. If the permission settings are not set ``execute -> everybody`` continue here!
+6. You may either solve this via terminal follow the steps above or via the GUI. For the GUI see below:
+7. Open a terminal window:
+ 
+TIP: You can use ``CTRL+T`` to open it.
+
+8. Type following line and press enter:
+[source,shell]
+ sudo pcmanfm
+
+9. Now repeat steps 1.-4. and since you have now root permissions, change the permission to execute to all/everybody!
+10. You should now be able to star Teams.
 
